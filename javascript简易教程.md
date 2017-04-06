@@ -1,3 +1,19 @@
+## javascript放哪里
+因为javascript是程序，是代码。代码是不能自己直接运行的，需要借助其他的程序才能运行，比如python语言需要python，javascript需要nodejs。javascript除了可以使用nodejs来运行以外还可以写进html，然后借助浏览器来运行。这也是javascript最早的运行方式。
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title></title>
+	</head>
+	<body>
+	<script>
+        所有的javascript需要放在script里面才能够运行
+	</script>
+	</body>
+</html>
+```
 ## 一行程序
 ### 变量声明
 
