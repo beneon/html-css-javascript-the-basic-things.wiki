@@ -1,5 +1,6 @@
 欢迎来到网络前端编程入门课程主页
 内容概要：
+- [[常用语句，DOM，对象](https://github.com/beneon/html-css-javascript-the-basic-things/wiki/DOM%EF%BC%8C%E5%AF%B9%E8%B1%A1%E4%BB%A5%E5%8F%8A%E5%B8%B8%E7%94%A8%E8%AF%AD%E5%8F%A5)]
 -  [<a href="https://github.com/beneon/html-css-javascript-the-basic-things/wiki/%E4%B8%AD%E6%9C%9F%E6%80%BB%E7%BB%93" style="
     color: red;
 ">中期总结</a>]
