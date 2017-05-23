@@ -1,3 +1,5 @@
+[当前文档的pdf版](https://github.com/beneon/html-css-javascript-the-basic-things/blob/master/c8/review.pdf)
+
 ## javascript的对象
 对象（object）是javascript里面很重要的一个部分。尽管在入门的时候我们不需要自己写一个对象，不过至少要知道对象的用法。
 
