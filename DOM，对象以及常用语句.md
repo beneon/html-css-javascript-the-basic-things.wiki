@@ -53,7 +53,7 @@ var ul = document.getElementById('ullist')
 console.log(ul.children)
 // 输出值是[<li>...</li>]，也就是包含了ul里面所有li（现在只有一个）的类似数组的集合
 ```
-那么现在要获取第一个（也是唯一一个）li，正确的程序就是:`ul.children[0]`。那如果要进一步获取那个<a></a>元素呢？
+那么现在要获取第一个（也是唯一一个）li，正确的程序就是:`ul.children[0]`。那如果要进一步获取那个`<a></a>`元素呢？
 
 如果`ul.children[0]`是现在的li的话，这个li的children属性就包含了a，所以正确的程序是：`ul.children[0].children[0]`
 
